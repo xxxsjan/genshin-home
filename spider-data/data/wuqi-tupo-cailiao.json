@@ -122,6 +122,11 @@
       "describe": "用途：武器突破素材",
       "wuqi": [
         {
+          "name": "秘星典谕",
+          "src": "https://act-upload.mihoyo.com/wiki-user-upload/2026/11/02/75833613/956a67d2271b4c87ef132b1899775c5c_3545338163951140614.png",
+          "count": "80级*6"
+        },
+        {
           "name": "凝雪沉心",
           "src": "https://act-upload.mihoyo.com/wiki-user-upload/2026/09/19/75833613/e3e1076080f1c7f4db35db82a9db8a0b_7387254172529858045.png",
           "count": "80级*4"
@@ -161,6 +166,11 @@
       ],
       "describe": "用途：武器突破素材【炼金】凛雪帝皇的辞决",
       "wuqi": [
+        {
+          "name": "秘星典谕",
+          "src": "https://act-upload.mihoyo.com/wiki-user-upload/2026/11/02/75833613/956a67d2271b4c87ef132b1899775c5c_3545338163951140614.png",
+          "count": "60级*5；70级*9"
+        },
         {
           "name": "凝雪沉心",
           "src": "https://act-upload.mihoyo.com/wiki-user-upload/2026/09/19/75833613/e3e1076080f1c7f4db35db82a9db8a0b_7387254172529858045.png",
@@ -202,6 +212,11 @@
       "describe": "用途：武器突破素材【炼金】凛雪帝皇的悲恤",
       "wuqi": [
         {
+          "name": "秘星典谕",
+          "src": "https://act-upload.mihoyo.com/wiki-user-upload/2026/11/02/75833613/956a67d2271b4c87ef132b1899775c5c_3545338163951140614.png",
+          "count": "40级*5；50级*9"
+        },
+        {
           "name": "凝雪沉心",
           "src": "https://act-upload.mihoyo.com/wiki-user-upload/2026/09/19/75833613/e3e1076080f1c7f4db35db82a9db8a0b_7387254172529858045.png",
           "count": "40级*3；50级*6"
@@ -241,6 +256,11 @@
       ],
       "describe": "用途：武器突破素材【炼金】凛雪帝皇的庆仪",
       "wuqi": [
+        {
+          "name": "秘星典谕",
+          "src": "https://act-upload.mihoyo.com/wiki-user-upload/2026/11/02/75833613/956a67d2271b4c87ef132b1899775c5c_3545338163951140614.png",
+          "count": "20级*5"
+        },
         {
           "name": "凝雪沉心",
           "src": "https://act-upload.mihoyo.com/wiki-user-upload/2026/09/19/75833613/e3e1076080f1c7f4db35db82a9db8a0b_7387254172529858045.png",
