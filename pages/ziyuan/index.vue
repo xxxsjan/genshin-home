@@ -24,6 +24,12 @@ const resources: ResourceItem[] = [
     name: "23bb82e77d271193e9e9da25aa9e026f_500896509362557603.webm",
   },
   {
+    date: "2026-10-26",
+    type: "WEBP",
+    url: "https://launcher-webstatic.mihoyo.com/launcher-public/2026/10/26/92a99b0d88182fd97689c8c81dbec67e_8179057238173878114.webp",
+    name: "92a99b0d88182fd97689c8c81dbec67e_8179057238173878114.webp",
+  },
+  {
     date: "2026-10-14",
     type: "WEBP",
     url: "https://launcher-webstatic.mihoyo.com/launcher-public/2026/10/14/aa10489e2d17aae9ca7fa4708b8737f5_3678399391920397251.webp",
