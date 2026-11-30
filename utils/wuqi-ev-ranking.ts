@@ -37,6 +37,32 @@ export type WuqiEvCharacter = {
 
 export const wuqiEvRanking: WuqiEvCharacter[] = [
   {
+    character: "安娜丝塔夏",
+    signature: "银昼",
+    icon: "https://static.nanoka.cc/assets/gi/UI_AvatarIcon_Anastasya.webp",
+    scenario: "冰神主C向 · 以专武银昼精1 = 100% 为基准",
+    source: "冰神主C向武器推荐（攻略图整理）",
+    weapons: [
+      {
+        name: "银昼",
+        expect: 100,
+        refine: "精1",
+        icon: "https://static.nanoka.cc/assets/gi/UI_EquipIcon_Bow_Ullr.webp",
+      },
+      { name: "冬极白星", expect: 94.6, refine: "精1", note: "4层" },
+      { name: "最初的大魔术", expect: 93.4, refine: "精1", note: "3冰" },
+      { name: "悬黎千钧", expect: 92.3, refine: "精5" },
+      { name: "飞雷之弦振", expect: 89.4, refine: "精1" },
+      { name: "冬极白星", expect: 88.1, refine: "精1", note: "3层" },
+      { name: "天空之翼", expect: 86.6, refine: "精1" },
+      { name: "最初的大魔术", expect: 86.6, refine: "精1", note: "双冰" },
+      { name: "柔风游弦", expect: 84.7, refine: "精5" },
+      { name: "若水", expect: 79.8, refine: "精1" },
+      { name: "星鹫赤羽", expect: 78.6, refine: "精1" },
+      { name: "碎链", expect: 74.4, refine: "精5" },
+    ],
+  },
+  {
     character: "米提亚",
     signature: "秘星典谕",
     scenario:
@@ -262,5 +288,4 @@ export const wuqiEvRanking: WuqiEvCharacter[] = [
       { name: "碎链", expect: 63.7, refine: "精1" },
     ],
   },
-
 ];
